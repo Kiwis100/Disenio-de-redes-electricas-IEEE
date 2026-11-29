@@ -18,6 +18,8 @@ Proyecto de Complejidad Algorítmica. Modela las subestaciones de distribución 
 | Backtracking | `BACKTRACKING_DataSet.py` | (Configuraciones posibles con poda (Restricciones)|
 |Programación dinámica (mochila 0/1) | `analisis_red.py` | Elige qué enlaces reforzar con un presupuesto de cable para cubrir la mayor criticidad |
 | DP en grafos (Bellman-Ford y Floyd-Warshall) | `analisis_red.py` | Rutas de menor cable desde la fuente y distancias entre zonas |
+| UFDS) | `ufds.py` | Conxeion_arbol principal |
+| MST| `mst_prim.py` | PRIM |
 
 ## Archivos
 - `Pythons/red_electrica_chimbote.py`: lee el CSV y construye el grafo.
